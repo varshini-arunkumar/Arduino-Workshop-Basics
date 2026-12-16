@@ -44,5 +44,5 @@ My current focus is reverse-engineering this firmware. My next steps are:
 ## 📜 Workshop Certificate
 
 <p align="center">
-  <img src="26BEC1065(2).png" alt="Arduino Workshop Certificate" width="650">
+  <img src="26BEC1065 (2).png" alt="Arduino Workshop Certi" width="650">
 </p>

@@ -38,3 +38,11 @@ While I successfully wired, deployed, and tested the physical hardware integrati
 My current focus is reverse-engineering this firmware. My next steps are:
 - [ ] Understand the non-blocking timer alternatives to the `delay()` function.
 - [ ] Write my own custom logic from scratch for a new sensor integration.
+
+---
+
+## 📜 Workshop Certificate
+
+<p align="center">
+  <img src="26BEC1065(2).png" alt="Arduino Workshop Certificate" width="650">
+</p>
